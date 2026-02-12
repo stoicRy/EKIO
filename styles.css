@@ -1,0 +1,504 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+   
+    background-image: url('bg.jpg'); 
+
+
+    background-size: cover;
+    color: #fff;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+}
+
+nav .logo img {
+    width: 50px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #00ffe0;
+}
+
+/* HAMBURGER MENU */
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: white;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    margin-top: 100px; 
+    padding: 50px;
+    background-color: rgba(0, 0, 0, 0.3); 
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.hero .btn {
+    padding: 10px 20px;
+    background-color: rgba(0, 255, 234, 0.5);
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero .btn:hover {
+    background-color: rgba(0, 255, 234, 0.8);
+}
+
+/* FEATURED GAME */
+.featured-game {
+    text-align: center;
+    padding: 50px;
+    background-color: rgba(0, 0, 0, 0.3);
+}
+
+.featured-game img {
+    max-width: 80%;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5);
+    margin-top: 50px;
+}
+
+/* LOGIN SECTION */
+.login-section {
+    max-width: 400px;
+    margin: 150px auto; 
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 10px;
+    text-align: center;
+}
+
+.login-section h1 {
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.login-form label {
+    text-align: left;
+    font-weight: bold;
+}
+
+.login-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.login-form button {
+    padding: 10px;
+    background-color: rgba(0, 255, 234, 0.5);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-form button:hover {
+    background-color: rgba(0, 255, 234, 0.8);
+}
+
+.login-section p {
+    margin-top: 15px;
+}
+
+.login-section a {
+    color: #00ffea;
+    text-decoration: none;
+}
+
+.login-section a:hover {
+    text-decoration: underline;
+}
+
+/* GAMES SECTION */
+.games-section {
+    max-width: 1000px;
+    margin: 150px auto 50px; 
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4); 
+    border-radius: 10px;
+}
+
+.games-section h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.game-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.05); 
+    padding: 15px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 234, 0.4);
+}
+
+.game-card img {
+    width: 100%;         
+    max-width: 200px;    
+    height: auto;         
+    border-radius: 8px;
+}
+
+.game-info h2 {
+    margin-bottom: 10px;
+    color: #00ffe0;
+}
+
+.game-info p {
+    font-size: 1em;
+    color: #fff;
+}
+
+/* NEWS SECTION */
+.news-section {
+    max-width: 900px;
+    margin: 150px auto 50px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+}
+
+.news-section h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5em;
+}
+
+.news-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 234, 0.4);
+}
+
+.news-card h2 {
+    color: #00ffe0;
+    margin-bottom: 5px;
+}
+
+.news-card .date {
+    font-size: 0.9em;
+    color: #ccc;
+    margin-bottom: 10px;
+}
+
+.news-card p {
+    color: #fff;
+}
+
+/* COMMUNITY SECTION */
+.community-section {
+    max-width: 900px;
+    margin: 150px auto 50px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 10px;
+}
+
+.community-section h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2.5em;
+    color: #00ffe0;
+}
+
+.community-section p {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.community-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.community-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 234, 0.4);
+}
+
+.community-card h2 {
+    color: #00ffe0;
+    margin-bottom: 8px;
+}
+
+.community-card p {
+    color: #fff;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    max-width: 900px;
+    margin: 150px auto 50px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 10px;
+    text-align: center;
+}
+
+.about-section h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #00ffe0;
+}
+
+.about-section p {
+    color: #fff;
+    margin-bottom: 30px;
+}
+
+.about-card {
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 255, 234, 0.4);
+}
+
+.about-card h2 {
+    color: #00ffe0;
+    margin-bottom: 10px;
+}
+
+.about-card p {
+    color: #fff;
+}
+
+/* LIGHT THEME */
+body.light-theme {
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+body.light-theme nav {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+body.light-theme .games-section,
+body.light-theme .news-section,
+body.light-theme .community-section,
+body.light-theme .about-section {
+    background-color: rgba(255, 255, 255, 0.6);
+    color: #000;
+}
+
+body.light-theme .game-card,
+body.light-theme .news-card,
+body.light-theme .community-card,
+body.light-theme .about-card {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #000;
+}
+
+/* NAVBAR RESPONSIVE & HAMBURGER FIXED */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 10px 20px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        background: rgba(0,0,0,0.9);
+        padding: 15px;
+        gap: 10px;
+        border-radius: 10px 0 0 10px;
+        z-index: 10;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links li {
+        margin: 10px 0;
+        text-align: center;
+    }
+
+    .nav-links li a {
+        font-size: 1.2em;
+    }
+}
+
+/* CARDS RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .game-card, .news-card, .community-card, .about-card {
+        width: 90%;          
+        margin: 15px auto;   
+    }
+
+    .game-card img {
+        max-width: 100%;
+        height: auto;
+    }
+}
+
+/* MAIN SECTIONS RESPONSIVE */
+@media screen and (max-width: 500px) {
+    .hero h1 {
+        font-size: 1.8em;
+    }
+
+    .hero p {
+        font-size: 1em;
+    }
+
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.9em;
+    }
+}
+
+/* GAME OF THE DAY */
+.game-of-the-day {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(0,0,0,0.5);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.game-of-the-day h2 {
+    margin-bottom: 15px;
+}
+
+.game-of-the-day p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e0c5c5;
+}
+
+/* BUTTON HOVER EFFECT */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #00ffe0;
+    color: #000;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #00ffe0;
+}
+
+/* CARD HOVER EFFECTS FOR ALL SECTIONS */
+.game-card, .news-card, .community-card, .about-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.game-card:hover, .news-card:hover, .community-card:hover, .about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 255, 234, 0.5);
+}
+
+body, main, .games-section, .news-section, .community-section, .about-section {
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+
